@@ -17,7 +17,8 @@ The easiest way to use customize the indicator is to use XML styleable attribute
     app:dotRadius="dimension"
     app:dotPadding="dimension"
     app:selectedDotColor="color"
-    app:unselectedDotColor="color"/>
+    app:unselectedDotColor="color"
+    app:viewPagerId="id" />
 ```
 
 The following attributes can be customized:
@@ -26,6 +27,8 @@ The following attributes can be customized:
 * `dotPadding`: the width of the space between each dot.
 * `selectedDotColor`: the color of the dot for the currently selected page.
 * `unselectedDotColor`: the color of indicator dots and animation paths for unselected pages
+
+If you do not want to layout the indicator as a direct child of your `ViewPager`, you can make it a sibling of the `ViewPager` in a different `ViewGroup` and then use the `app:viewPagerId` attribute to point the indicator to its associated `ViewPager` by its view ID. You **must** attach the indicator to a `ViewPager` using either this attribute or by using the implicit binding created when the indicator is added as a child view of the pager.
 
 ## Java 
 
